@@ -1,5 +1,5 @@
 ---
-license: gemma
+license: apache-2.0
 library_name: transformers
 pipeline_tag: text-generation
 base_model: TrevorJS/gemma-4-26B-A4B-it-uncensored
@@ -493,7 +493,7 @@ The authors, contributors, and distributors of this model and container image ("
 
 ## License
 
-This model inherits the [Gemma license](https://ai.google.dev/gemma/terms) from Google.
+This model inherits the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0) from Google.
 
 ## Support the work
 
